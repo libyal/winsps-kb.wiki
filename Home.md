@@ -6,9 +6,9 @@ winspsrc is a Python module part of winsps-kb to allow reuse of Windows Serializ
 
 ### Project status
 
-[Github Actions](https://github.com/libyal/winsps-kb/actions) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
+[Github Actions](https://github.com/libyal/winsps-kb/actions) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
 --- | --- | --- | ---
-![test_docker](https://github.com/libyal/winsps-kb/workflows/test_docker/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/6gbo0yrm7xmf0f25?svg=true)](https://ci.appveyor.com/project/joachimmetz/winsps-kb) | [![codecov](https://codecov.io/gh/libyal/winsps-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winsps-kb) | [![PyPI version](https://badge.fury.io/py/winsps.svg)](https://badge.fury.io/py/winsps)
+![test_docker](https://github.com/libyal/winsps-kb/workflows/test_docker/badge.svg) | [![codecov](https://codecov.io/gh/libyal/winsps-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winsps-kb) | [![PyPI version](https://badge.fury.io/py/winsps.svg)](https://badge.fury.io/py/winsps)
 
 ### Dependencies
 
